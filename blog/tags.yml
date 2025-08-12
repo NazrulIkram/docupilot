@@ -17,3 +17,23 @@ hola:
   label: Hola
   permalink: /hola
   description: Hola tag description
+
+leadership:
+  label: Leadership
+  permalink: /blog/tags/leadership
+  description: Posts about leading teams, projects, and initiatives.
+
+community:
+  label: Community
+  permalink: /blog/tags/community
+  description: Stories and tips about community building, collaboration, and networking.
+
+data-science:
+  label: Data Science
+  permalink: /blog/tags/data-science
+  description: Insights and experiences in analytics, data projects, and AI applications.
+
+banking:
+  label: Banking
+  permalink: /blog/tags/banking
+  description: Posts about banking innovation, finance, and digital transformation.

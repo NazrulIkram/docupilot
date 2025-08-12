@@ -4,32 +4,32 @@ import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
+    title: 'Read online repo to generate document',
+    Svg: require('@site/static/img/undraw_online-organizer_1kdy.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        Automatically reads an online code repository and generates documentation based on the code it finds. 
+        It's great for quickly creating initial project documentation without manual effort.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
+    title: 'Step-by-step code explanation',
+    Svg: require('@site/static/img/undraw_road-to-knowledge_f9zn.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        Provides a detailed, line-by-line breakdown of a code snippet or function. 
+        It's useful for understanding complex logic, debugging, or learning a new language or framework by seeing how each part works together.
       </>
     ),
   },
   {
-    title: 'Powered by React',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
+    title: 'Custom prompt-based documentation',
+    Svg: require('@site/static/img/undraw_booking_1ztt.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        Allows you to generate documentation tailored to a specific request or prompt. 
+        Instead of creating a standard document, you can ask for things like a "quick start guide," a "technical overview for senior developers," or an "API reference," and the system will create it for you.
       </>
     ),
   },
